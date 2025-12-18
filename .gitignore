@@ -1,0 +1,17 @@
+# Build output
+cshark
+*.o
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+
+# Debug
+*.dSYM/
+core
+
+# OS files
+.DS_Store
+Thumbs.db
